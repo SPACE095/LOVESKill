@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Skill – البيزنس</title>
+  <link rel="stylesheet" href="business.css">
+</head>
+<body class="business-page">
+  <header>
+    <div class="logo">Love Skill</div>
+    <nav>
+      <ul>
+        <li><a href="the_main_page.html">الرئيسية</a></li>
+        <li><a href="settings.html">الإعدادات</a></li>
+        <li><a href="Home.html" id="logoutBtn">تسجيل الخروج</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>مجال البيزنس</h1>
+    <p>هنا تجد أقوى الفيديوهات لتطوير مهاراتك في إدارة الأعمال والتجارة.</p>
+  </section>
+
+  <section class="videos">
+    <h2>فيديوهات احترافية</h2>
+    <div class="video-grid">
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/2XUjlJfJ2kY" frameborder="0" allowfullscreen></iframe>
+        <h3>أساسيات ريادة الأعمال</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/O7nVsI7mYJY" frameborder="0" allowfullscreen></iframe>
+        <h3>التسويق العصري</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/7h3EzKmsl1k" frameborder="0" allowfullscreen></iframe>
+        <h3>الإدارة المالية</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/smhgYDb8LCg" frameborder="0" allowfullscreen></iframe>
+        <h3>تطوير الأعمال</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/QTzm2sWTPlI" frameborder="0" allowfullscreen></iframe>
+        <h3>مهارات العرض والإقناع</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/lLM1gYXXxWE" frameborder="0" allowfullscreen></iframe>
+        <h3>القيادة في الشركات</h3>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Love Skill. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script>
+    document.getElementById('logoutBtn').addEventListener('click', () => {
+      localStorage.removeItem('loggedIn');
+      window.location.href = 'login.html';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Skill – اللغات</title>
+  <link rel="stylesheet" href="languages.css">
+</head>
+<body class="languages-page">
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="logo">Love Skill</div>
+    <nav>
+      <ul>
+        <li><a href="the_main_page.html">الرئيسية</a></li>
+        <li><a href="settings.html">الإعدادات</a></li>
+        <li><a href="Home.html" id="logoutBtn" class="logout">تسجيل الخروج</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>مجال اللغات</h1>
+      <p>تعلّم لغات جديدة بسهولة من خلال الفيديوهات والمصادر المميزة.</p>
+    </div>
+  </section>
+
+  <!-- ===== Videos Section ===== -->
+  <section class="videos">
+    <h2>الفيديوهات التعليمية</h2>
+    <div class="video-grid">
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/KxvP_xw5TS8" allowfullscreen></iframe>
+        <h3>أساسيات اللغة الإنجليزية</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/UdDL4Uu6xB4" allowfullscreen></iframe>
+        <h3>تعلم الفرنسية للمبتدئين</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/I-LXxJM8tuI" allowfullscreen></iframe>
+        <h3>تعلم الإسبانية خطوة بخطوة</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/wA4XWZT-pJY" allowfullscreen></iframe>
+        <h3>إتقان النطق الإنجليزي</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/jBe4lGDTAJY" allowfullscreen></iframe>
+        <h3>تعلم الألمانية بسهولة</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/TU2pVYsYvyo" allowfullscreen></iframe>
+        <h3>كيف تتعلم لغة جديدة بسرعة</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 Love Skill. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script>
+    // زر تسجيل الخروج
+    document.getElementById('logoutBtn').addEventListener('click', () => {
+      localStorage.removeItem('loggedIn');
+      window.location.href = 'login.html';
+    });
+  </script>
+</body>
+</html>

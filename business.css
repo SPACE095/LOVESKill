@@ -1,0 +1,106 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body.business-page {
+  font-family: 'Cairo', sans-serif;
+  background: linear-gradient(to bottom, #0d1b2a, #1b263b);
+  color: #f8f9fa;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #1b263b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffd700;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+nav a {
+  color: #f8f9fa;
+  text-decoration: none;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #ffd700;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(to right, #14213d, #1b263b);
+}
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #ffd700;
+}
+.hero p {
+  font-size: 1.3rem;
+  color: #d3d3d3;
+}
+
+/* Videos */
+.videos {
+  padding: 40px;
+}
+.videos h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #ffd700;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.video-card {
+  background: #1b263b;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.video-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+}
+.video-card iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.video-card h3 {
+  text-align: center;
+  color: #ffd700;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0d1b2a;
+  color: #d3d3d3;
+  margin-top: 40px;
+}

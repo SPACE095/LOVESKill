@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Skill – الهندسة</title>
+  <link rel="stylesheet" href="engineering.css">
+</head>
+<body class="engineering-page light-mode">
+  <header>
+    <div class="logo">Love Skill</div>
+    <nav>
+      <ul>
+        <li><a href="the_main_page.html">الرئيسية</a></li>
+        <li><a href="setting.html">الإعدادات</a></li>
+        <li><a href="Home.html" id="logoutBtn">تسجيل الخروج</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>مجال الهندسة</h1>
+    <p>تعرف على أحدث الدروس والفيديوهات الهندسية المتنوعة.</p>
+  </section>
+
+  <section class="videos">
+    <h2>فيديوهات تعليمية</h2>
+    <div class="video-grid">
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/uH9f5LrIOPM" frameborder="0" allowfullscreen></iframe>
+        <h3>مقدمة في الهندسة المدنية</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/yZ-vC1LrKqU" frameborder="0" allowfullscreen></iframe>
+        <h3>أساسيات الهندسة الميكانيكية</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/k1D1nG1AA0c" frameborder="0" allowfullscreen></iframe>
+        <h3>الهندسة الكهربائية – مبادئ أساسية</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/pXr4cN02MW4" frameborder="0" allowfullscreen></iframe>
+        <h3>الهندسة المعمارية</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/EDQl4pK4kqs" frameborder="0" allowfullscreen></iframe>
+        <h3>الهندسة الصناعية</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/3LrTPOB7R54" frameborder="0" allowfullscreen></iframe>
+        <h3>برامج التصميم الهندسي CAD</h3>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Love Skill. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script>
+    // زر تسجيل الخروج
+    document.getElementById('logoutBtn').addEventListener('click', () => {
+      localStorage.removeItem('loggedIn');
+      window.location.href = 'login.html';
+    });
+  </script>
+</body>
+</html>

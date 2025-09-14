@@ -1,0 +1,149 @@
+/* إعدادات عامة */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+}
+
+body.languages-page {
+  background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+  transform: scale(1.05);
+}
+
+.logout {
+  background: #ff4b5c;
+  padding: 6px 15px;
+  border-radius: 8px;
+}
+
+.logout:hover {
+  background: #ff1e35;
+}
+
+/* ===== Hero ===== */
+.hero {
+  height: 300px;
+  background: url('https://images.unsplash.com/photo-1509099836639-18ba1795216d') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #ffcc00;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* ===== Videos Section ===== */
+.videos {
+  padding: 60px 30px;
+  text-align: center;
+}
+
+.videos h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #ffcc00;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.video-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+.video-card iframe {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+}
+
+.video-card h3 {
+  margin-top: 15px;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(5px);
+  margin-top: 50px;
+  color: #aaa;
+}

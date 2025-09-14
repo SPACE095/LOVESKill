@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Skill – الطب</title>
+  <link rel="stylesheet" href="medical.css">
+</head>
+<body class="medical-page light-mode">
+  <header>
+    <div class="logo">Love Skill</div>
+    <nav>
+      <ul>
+        <li><a href="the_main_page.html">الرئيسية</a></li>
+        <li><a href="settings.html">الإعدادات</a></li>
+        <li><a href="Home.html" id="logoutBtn">تسجيل الخروج</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>مجال الطب</h1>
+    <p>اكتشف أفضل الفيديوهات والدورات الطبية الموثوقة لتطوير معرفتك.</p>
+  </section>
+
+  <section class="videos">
+    <h2>فيديوهات تعليمية</h2>
+    <div class="video-grid">
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/rN2rx2mKFXM" frameborder="0" allowfullscreen></iframe>
+        <h3>أساسيات علم التشريح</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/0yXSPdS5Bjc" frameborder="0" allowfullscreen></iframe>
+        <h3>مقدمة في علم الأمراض</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/7kNDr2ATCkE" frameborder="0" allowfullscreen></iframe>
+        <h3>علم الأدوية – مبادئ أساسية</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/t2o7Y8d90T4" frameborder="0" allowfullscreen></iframe>
+        <h3>الفيزيولوجيا الطبية</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/qJfbq9WUE7g" frameborder="0" allowfullscreen></iframe>
+        <h3>مبادئ الجراحة العامة</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/o0YDSDkg0Ak" frameborder="0" allowfullscreen></iframe>
+        <h3>الأشعة – مقدمة سريعة</h3>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Love Skill. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script>
+    // زر تسجيل الخروج
+    document.getElementById('logoutBtn').addEventListener('click', () => {
+      localStorage.removeItem('loggedIn');
+      window.location.href = 'login.html';
+    });
+  </script>
+</body>
+</html>

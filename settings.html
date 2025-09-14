@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إعدادات – LoveSkill</title>
+  <link rel="stylesheet" href="setting.css">
+  <script defer src="very_importamt.js"></script>
+  <link rel="stylesheet" href="very_important.css">
+</head>
+<body class="protected light-mode">
+  <!-- الهيدر -->
+  <header class="navbar">
+    <div class="logo">LoveSkill</div>
+    <nav>
+      <a href="home.html" class="nav-link">الصفحة الرئيسية</a>
+      <a href="#" class="nav-link" id="logoutBtn">تسجيل الخروج</a>
+    </nav>
+  </header>
+
+  <!-- هيرو سكشن -->
+  <section class="hero settings-hero">
+    <h1>إعدادات LoveSkill</h1>
+    <p>يمكنك تعديل إعدادات العرض وتجربة الوضع الداكن/الفاتح.</p>
+  </section>
+
+  <!-- محتوى الإعدادات -->
+  <section class="settings-content">
+    <div class="settings-card">
+      <h2>الوضع الداكن / الفاتح</h2>
+      <p>اضغط على الزر لتبديل الوضع.</p>
+      <button class="btn" id="toggleTheme">تغيير الوضع</button>
+    </div>
+
+    <div class="settings-card">
+      <h2>معلومات الموقع</h2>
+      <p>صفحة الإعدادات بسيطة واحترافية، يمكنك إضافة إعدادات مستقبلية هنا.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 LoveSkill. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script>
+    // تحميل الوضع الحالي من LocalStorage
+    const body = document.body;
+    const savedTheme = localStorage.getItem("theme") || "light";
+    body.classList.remove("light-mode", "dark-mode");
+    body.classList.add(savedTheme === "dark" ? "dark-mode" : "light-mode");
+
+    // زر تبديل الوضع
+    const toggleBtn = document.getElementById("toggleTheme");
+    toggleBtn.addEventListener("click", () => {
+      if(body.classList.contains("dark-mode")){
+        body.classList.remove("dark-mode");
+        body.classList.add("light-mode");
+        localStorage.setItem("theme", "light");
+      } else {
+        body.classList.remove("light-mode");
+        body.classList.add("dark-mode");
+        localStorage.setItem("theme", "dark");
+      }
+    });
+
+    // زر تسجيل الخروج
+    document.getElementById("logoutBtn").addEventListener("click", () => {
+      localStorage.removeItem("loggedIn");
+      window.location.href = "login.html";
+    });
+  </script>
+</body>
+</html>

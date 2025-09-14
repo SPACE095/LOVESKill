@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Skill – العلوم</title>
+  <link rel="stylesheet" href="science.css">
+</head>
+<body class="science-page">
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="logo">Love Skill</div>
+    <nav>
+      <ul>
+        <li><a href="the_main_page.html">الرئيسية</a></li>
+        <li><a href="settings.html">الإعدادات</a></li>
+        <li><a href="#" id="logoutBtn" class="logout">تسجيل الخروج</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>مجال العلوم</h1>
+      <p>أفضل الفيديوهات والكتب لتطوير معرفتك العلمية – اكتشف، تعلّم، طبّق.</p>
+    </div>
+  </section>
+
+  <!-- ===== Videos Section ===== -->
+  <section class="videos">
+    <h2>الفيديوهات التعليمية</h2>
+    <div class="video-grid">
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/1nL5Lh2IX7M" allowfullscreen></iframe>
+        <h3>مقدمة في الفيزياء</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/qxQJv5GFU8E" allowfullscreen></iframe>
+        <h3>أساسيات الكيمياء</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/L05GsB9FC5M" allowfullscreen></iframe>
+        <h3>الأحياء للمبتدئين</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/HQxzjn9I7j0" allowfullscreen></iframe>
+        <h3>الفضاء والكون</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/5x0TTU2D6y4" allowfullscreen></iframe>
+        <h3>التكنولوجيا الحديثة</h3>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/Czh6dHknZ5c" allowfullscreen></iframe>
+        <h3>الطاقة المتجددة</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 Love Skill. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script>
+    // زر تسجيل الخروج
+    document.getElementById('logoutBtn').addEventListener('click', () => {
+      localStorage.removeItem('loggedIn');
+      window.location.href = 'login.html';
+    });
+  </script>
+</body>
+</html>
